@@ -13,6 +13,7 @@ class Invitation extends BaseController
 {
     private const TEMPLATES = [
         'undangan-1' => 'invitation/undangan-1',
+        'undangan-2' => 'invitation/undangan-2',
     ];
 
     public function show($slug)
