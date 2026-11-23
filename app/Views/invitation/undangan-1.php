@@ -111,8 +111,10 @@
                 <div class="container text-center">
                     <p data-aos="zoom-in-up" data-aos-duration="1500" data-aos-delay="600" class="work-sans"><i>
                             <?= esc($invitation['quote']) ?>
-                            <br><br>
-                            (Qs. Ar-Rum : 21)</i>
+                            <?php if (!empty($invitation['quote_source'])): ?>
+                                <br><br>
+                                (<?= esc($invitation['quote_source']) ?>)
+                            <?php endif; ?></i>
                     </p>
                 </div>
             </div>
