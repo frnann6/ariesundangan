@@ -6,10 +6,11 @@ const weddingMusic = document.getElementById("weddingMusic");
 
 let musicEnabled = false;
 
+const MUSIC_ICON =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>';
+
 function setMusicButtonState(isPlaying) {
-  musicToggle.innerHTML = isPlaying
-    ? `<i class="bi bi-pause-circle-fill"></i>`
-    : `<i class="bi bi-play-circle-fill"></i>`;
+  musicToggle.innerHTML = MUSIC_ICON;
   musicToggle.setAttribute("aria-pressed", String(isPlaying));
 
   if (isPlaying) {
