@@ -10,3 +10,11 @@
         width: 210px;
     }
 }
+
+/* Desktop: tempelkan tombol musik ke tepi kanan kolom undangan (430px) */
+@media (min-width: 768px) {
+    .music-toggle {
+        right: calc(50% - 203px);
+        bottom: 24px;
+    }
+}
