@@ -9,6 +9,7 @@ class Catalogs extends BaseController
 {
     private const TEMPLATES = [
         'undangan-1',
+        'undangan-2',
     ];
 
     public function show(string $template)
