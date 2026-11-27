@@ -25,7 +25,7 @@
 			<span class="work-sans wedding-text animate__animated animate__zoomIn animate__delay-1s">THE WEDDING OF</span>
 			<h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s">Eren &amp; Mikasa</h1>
 			<span class="work-sans kepada animate__animated animate__zoomIn animate__delay-1s">Kepada Bapak/Ibu/Saudara/i</span>
-			<h4 id="namaTamu" class="work-sans animate__animated animate__zoomIn animate__delay-1s"></h4>
+			<h4 id="namaTamu" class="work-sans animate__animated animate__zoomIn animate__delay-1s">Nama tamu</h4>
 			<p id="btnOpen" class="work-sans animate__animated animate__zoomIn animate__delay-1s"><i class="bi bi-envelope-open-fill"></i> Buka Undangan</p>
 		</div>
 	</div>
