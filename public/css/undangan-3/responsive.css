@@ -1,0 +1,5 @@
+@media (min-width:768px){
+	body{background:#E3D6D1}
+	.invitation{box-shadow:0 0 60px #4A364033}
+	.music-toggle{right:calc(50% - 215px + 16px)}
+}
