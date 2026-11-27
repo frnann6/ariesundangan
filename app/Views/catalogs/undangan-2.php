@@ -16,7 +16,8 @@
 </head>
 
 <body>
-    <div class="cover" id="coverScreen">
+    <div class="cover" id="coverScreen"
+        style="--cover-photo: url('<?= base_url('img/cover-photo/naruto-hinata/naruto-hinata.png') ?>');">
         <img src="<?= base_url('img/undangan-2/dekorasi/top-flow.png') ?>"
             alt="" class="flower flower-top-left">
         <img src="<?= base_url('img/undangan-2/dekorasi/bottom-flow.png') ?>"
