@@ -137,7 +137,7 @@
                         target="_blank">
                         <div class="catalog-preview">
                             <span class="preview-badge">Tema 02</span>
-                            <img src="<?= base_url('img/catalog-design/undangan-1.png') ?>"
+                            <img src="<?= base_url('img/catalog-design/undangan-2.png') ?>"
                                 alt="Preview tema undangan Soft Editorial">
                             <div class="preview-overlay"><span>Lihat contoh <i class="bi bi-arrow-up-right"></i></span>
                             </div>
@@ -148,7 +148,7 @@
                                 class="catalog-action">Lihat contoh <i class="bi bi-arrow-up-right"></i></span>
                         </div>
                     </a>
-                    <a class="catalog-card catalog-card-photo" href="<?= base_url('eren-mikasa') ?>">
+                    <a class="catalog-card catalog-card-photo" href="<?= base_url('catalogs/undangan-3') ?>">
                         <div class="catalog-preview"><span class="preview-badge">Tema 03</span><img
                                 src="<?= base_url('img/catalog-design/undangan-1.png') ?>"
                                 alt="Preview tema undangan Gallery Story">
