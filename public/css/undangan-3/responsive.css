@@ -1,5 +1,186 @@
-@media (min-width:768px){
-	body{background:#E3D6D1}
-	.invitation{box-shadow:0 0 60px #4A364033}
-	.music-toggle{right:calc(50% - 215px + 16px)}
+/* == RESPONSIVE == */
+
+@media (min-width:768px) {
+	body {
+		background: #E3D6D1
+	}
+
+	.invitation {
+		box-shadow: 0 0 60px #4A364033
+	}
+
+	.music-toggle {
+		right: calc(50% - 215px + 16px)
+	}
+}
+
+/* HP: dekorasi sedikit dikecilkan */
+@media (max-width:480px) {
+	.cover .second-cover {
+		padding: 0 26px
+	}
+
+	.cover .flower {
+		width: 200px
+	}
+
+	.cover::after {
+		width: 200px
+	}
+}
+
+/* Layar agak pendek: foto cover & teks dirapatkan */
+@media (max-height:760px) {
+	.cover::before {
+		height: 62%
+	}
+
+	.cover .second-cover h1 {
+		font-size: 29px;
+		margin: 8px 0 12px
+	}
+
+	.cover .second-cover h4 {
+		margin-bottom: 14px
+	}
+}
+
+/* Layar pendek (HP lama / address bar besar) */
+@media (max-height:640px) {
+	.cover {
+		padding-bottom: 20px
+	}
+
+	.cover::before {
+		height: 56%
+	}
+
+	.cover .second-cover .wedding-text {
+		font-size: 10px
+	}
+
+	.cover .second-cover .kepada {
+		font-size: 10px
+	}
+
+	.cover .second-cover h1 {
+		font-size: 25px;
+		margin: 6px 0 8px
+	}
+
+	.cover .second-cover h4 {
+		font-size: 14px;
+		margin: 2px 0 12px
+	}
+
+	.cover .second-cover #btnOpen {
+		padding: 9px 20px
+	}
+}
+
+/* Landscape / tinggi sangat terbatas */
+@media (max-height:520px) {
+	.cover::before {
+		height: 46%
+	}
+
+	.cover .second-cover h1 {
+		font-size: 21px;
+		margin: 4px 0 6px
+	}
+
+	.cover .second-cover h4 {
+		margin-bottom: 8px
+	}
+
+	.cover .flower,
+	.cover::after {
+		width: 150px
+	}
+}
+
+/* === SECTION SAVE DATE === */
+
+/* HP sempit */
+@media (max-width:400px) {
+	.invitation .save-date {
+		padding: 56px 7px
+	}
+
+	.invitation .save-date .foto {
+		width: 180px;
+		height: 180px;
+		border-width: 5px
+	}
+
+	.invitation .save-date h1 {
+		font-size: 38px
+	}
+
+	.invitation .save-date .wedding-text {
+		font-size: 14px;
+		letter-spacing: .22em
+	}
+
+	.invitation .save-date .ftl,
+	.invitation .save-date .fbr {
+		width: 220px
+	}
+}
+
+/* Layar pendek */
+@media (max-height:700px) {
+	.invitation .save-date {
+		padding: 40px 7px
+	}
+
+	.invitation .save-date .foto {
+		width: 190px;
+		height: 190px
+	}
+
+	.invitation .save-date h1 {
+		font-size: 34px
+	}
+
+	.invitation .save-date .paragph {
+		font-size: 12px
+	}
+
+	.invitation .save-date .date {
+		padding: 8px 0
+	}
+
+	.invitation .save-date .ftl,
+	.invitation .save-date .fbr {
+		width: 190px
+	}
+}
+
+/* HP lama / address bar besar */
+@media (max-height:620px) {
+	.invitation .save-date {
+		padding: 24px 7px
+	}
+
+	.invitation .save-date .foto {
+		width: 150px;
+		height: 150px;
+		border-width: 4px
+	}
+
+	.invitation .save-date h1 {
+		font-size: 28px;
+		margin: 6px 0
+	}
+
+	.invitation .save-date .btn-save-date {
+		padding: 8px 16px;
+		font-size: 11px
+	}
+
+	.invitation .save-date .ftl,
+	.invitation .save-date .fbr {
+		width: 150px
+	}
 }
