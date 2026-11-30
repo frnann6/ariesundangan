@@ -156,11 +156,8 @@ section {
     top: 0;
     left: 0;
     right: 0;
-    height: 63%;
-    background-image: var(--cover-photo);
-    background-position: center top;
-    background-size: cover;
-    background-repeat: no-repeat;
+    height: 76%;
+    background: url("../../img/undangan-2/dekorasi/cover-scene.svg") center top/cover no-repeat;
     -webkit-mask-image: linear-gradient(180deg, #000000 0%, #000000 55%, #00000000 100%);
     mask-image: linear-gradient(180deg, #000000 0%, #000000 55%, #00000000 100%)
 }
@@ -192,7 +189,7 @@ section {
 }
 
 .cover .flower-top-left {
-    width: 55%
+    width: 80%
 }
 
 .cover .flower-bottom {
@@ -208,21 +205,19 @@ section {
     width: 100%;
     max-width: none;
     padding: 0 28px;
-    margin-bottom: 50px;
     text-align: left
 }
 
 .cover .wedding-text {
     display: block;
-    margin-bottom: 20px;
     font-size: 12px;
     letter-spacing: .3em;
     color: #12306B
 }
 
 .cover h1 {
-    margin: 10px 0 10px;
-    font-size: 40px;
+    margin: 10px 0 26px;
+    font-size: 56px;
     line-height: 1.05;
     color: #12306B
 }
@@ -509,11 +504,6 @@ section {
 .btn-save-locate:hover {
     background: #12306B;
     color: #FFFFFF
-}
-
-.resepsi {
-    padding-top: 36px;
-    margin-top: 20px;
 }
 
 /* Gallery */
@@ -972,7 +962,7 @@ footer {
     padding: 0;
     border: none;
     border-radius: 50%;
-    background: #0d224c;
+    background: #12306B;
     color: #FFFFFF;
     font-size: 18px;
     cursor: pointer;
@@ -1352,252 +1342,4 @@ footer {
     #namaTamu {
         margin-bottom: 18px
     }
-}
-
-/* ============================================================
-   SIZE SYNC — Ukuran teks & gambar disamakan dengan undangan-1
-   (skala tipografi: cover 35px, judul section 32/38/40px, body 13px,
-   foto 220x220, gallery 180/260/220, story 340x340).
-   Warna, radius, dan DEKORASI (flower / cover-scene / ftl-fbr) TIDAK diubah.
-   ============================================================ */
-
-/* Cover: ukuran teks cover tetap memakai ukuran asli undangan-2 */
-
-/* Save the date */
-.invitation .save-date .foto {
-    width: 220px;
-    height: auto;
-    aspect-ratio: 3/4;
-    /* bingkai kapsul: semua sudut melengkung penuh (ujung atas & bawah) */
-    border: 10px solid #FFFFFF;
-    border-radius: 999px;
-    outline: 0;
-    box-shadow: 0 12px 28px rgba(18, 48, 107, .16)
-}
-
-.invitation .save-date h1 {
-    font-size: 32px
-}
-
-.invitation .save-date .paragph {
-    font-size: 13px
-}
-
-.invitation .save-date .date {
-    font-size: 13px;
-    font-weight: 600
-}
-
-/* Pasangan */
-.opening-couple .card p {
-    font-size: 13px
-}
-
-.salam-pembuka {
-    font-size: 13px
-}
-
-.opening-couple img {
-    width: 220px;
-    height: 220px;
-    aspect-ratio: 1/1
-}
-
-.opening-couple h1 {
-    font-size: 32px
-}
-
-.opening-couple h1.and {
-    font-size: 32px
-}
-
-/* Tanggal & lokasi */
-.date-locate .content>h1 {
-    font-size: 32px
-}
-
-.date-locate .content>.time {
-    gap: 12px
-}
-
-.border {
-    padding: 5px 10px;
-    border-radius: 20px
-}
-
-.border h1 {
-    font-size: 23px;
-    font-weight: 400
-}
-
-.akad .card>img {
-    width: 97%;
-    height: auto;
-    margin-right: auto;
-    margin-left: auto
-}
-
-.akad h1 {
-    font-size: 32px
-}
-
-.akad .date {
-    font-size: 13px
-}
-
-.akad .time,
-.akad .locate {
-    font-size: 13px
-}
-
-/* Gallery: tinggi gambar 180 / 260 (tall) / 220 (wide) seperti undangan-1 */
-.gallery h1 {
-    font-size: 40px
-}
-
-.gallery-grid {
-    display: block;
-    column-count: 2;
-    column-gap: 12px;
-    grid-auto-rows: auto;
-    padding: 20px 0
-}
-
-.gallery-item,
-.gallery-item--tall,
-.gallery-item--wide,
-.gallery-item:last-child {
-    display: inline-block;
-    width: 100%;
-    margin: 0 0 12px;
-    break-inside: avoid;
-    grid-row: auto;
-    grid-column: auto
-}
-
-.gallery-item img {
-    height: 180px;
-    border-radius: 12px;
-    object-fit: cover
-}
-
-.gallery-item--tall img {
-    height: 260px
-}
-
-.gallery-item--wide img {
-    height: 220px
-}
-
-/* Love story */
-.story h1 {
-    font-size: 40px
-}
-
-.story>img {
-    width: 340px;
-    height: 340px;
-    aspect-ratio: 1/1;
-    margin: 28px auto 36px
-}
-
-.story-year {
-    font-size: 12px
-}
-
-.story-card h3 {
-    font-size: 16px
-}
-
-.story-card p {
-    font-size: 13px
-}
-
-/* Amplop digital */
-.gift h1 {
-    font-size: 32px
-}
-
-.gift .card p {
-    font-size: 13px
-}
-
-.btn {
-    padding: 10px 15px;
-    font-size: 13px;
-    font-weight: 700
-}
-
-.gift-provider {
-    font-size: 14px
-}
-
-.gift-account-name {
-    font-size: 12px
-}
-
-.gift-account-number {
-    font-size: 16px
-}
-
-.gift-logo {
-    max-width: 90px;
-    max-height: 26px
-}
-
-/* Pesan */
-.message-inner {
-    max-width: 390px
-}
-
-.message-heading h1 {
-    font-size: 38px
-}
-
-.message-heading p {
-    font-size: 13px
-}
-
-.message-form label,
-.attendance-label {
-    font-size: 12px
-}
-
-.message-form input,
-.message-form textarea,
-.attendance-select {
-    font-size: 13px
-}
-
-.message-submit {
-    font-size: 12px
-}
-
-.message-status {
-    font-size: 11px
-}
-
-.message-card {
-    padding: 12px 14px
-}
-
-.message-author-info strong {
-    font-size: 13px
-}
-
-.message-card time {
-    font-size: 10px
-}
-
-.message-body {
-    font-size: 13px
-}
-
-/* Penutup */
-.thank-you h1 {
-    font-size: 48px
-}
-
-.thank-you p {
-    font-size: 15px
 }

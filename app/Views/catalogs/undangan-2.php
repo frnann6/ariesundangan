@@ -12,12 +12,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
     <link rel="stylesheet" href="<?= base_url('css/undangan-2/undangan-2.css') ?>">
-    <link rel="stylesheet" href="<?= base_url('css/undangan-2/responsive.css') ?>">
 </head>
 
 <body>
-    <div class="cover" id="coverScreen"
-        style="--cover-photo: url('<?= base_url('img/cover-photo/naruto-hinata/naruto-hinata.png') ?>');">
+    <div class="cover" id="coverScreen">
         <img src="<?= base_url('img/undangan-2/dekorasi/top-flow.png') ?>"
             alt="" class="flower flower-top-left">
         <img src="<?= base_url('img/undangan-2/dekorasi/bottom-flow.png') ?>"
@@ -57,7 +55,9 @@
         <section class="opening-couple">
             <div class="card">
                 <div class="container text-center">
-                    <p class="work-sans" data-aos="zoom-in-up" data-aos-duration="1500" data-aos-delay="600"><i>"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."<br><br>(Qs. Ar-Rum : 21)</i></p>
+                    <p class="work-sans" data-aos="zoom-in-up" data-aos-duration="1500" data-aos-delay="600"><i>Dan di
+                            antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
+                            pasangan-pasangan untukmu.<br><br>(Qs. Ar-Rum : 21)</i></p>
                 </div>
             </div>
             <div class="content text-center">
@@ -131,11 +131,9 @@
                             <div class="save-locate"><a href="#" class="btn-save-locate text-center">Lihat Lokasi</a>
                             </div>
                         </div>
-                    </div>
-                    <!-- <div class="divider-cont">
-                        <div class="divider"></div>
-                    </div> -->
-                    <div class="card resepsi">
+                        <div class="divider-cont">
+                            <div class="divider"></div>
+                        </div>
                         <div class="clone">
                             <h1 class="great-vibes" data-aos="zoom-in" data-aos-duration="1000">Resepsi</h1>
                             <p class="date" data-aos="zoom-in" data-aos-duration="1000">Sabtu, 20 Maret 2027</p>
@@ -147,7 +145,6 @@
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </section>
@@ -300,92 +297,32 @@
         </footer>
     </div>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init();</script>
     <script>
-        AOS.init();
-    </script>
-    <script>
-        var q = function(s) {
-            return document.querySelector(s)
-        };
-        var to = new URLSearchParams(location.search).get('to');
-        q('#namaTamu').textContent = to || 'Nama Tamu';
-        q('#btnOpen').addEventListener('click', function() {
-            q('#invitation').style.display = 'block';
-            q('#coverScreen').classList.add('is-closing');
-            if (window.AOS) {
-                AOS.refresh()
-            }
-            setTimeout(function() {
-                q('#coverScreen').style.display = 'none'
-            }, 5000)
-        });
-        q('#btnOpen').addEventListener('keydown', function(e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                this.click()
-            }
-        });
+        var q = function (s) { return document.querySelector(s) };
+        var to = new URLSearchParams(location.search).get('to'); q('#namaTamu').textContent = to || 'Nama Tamu';
+        q('#btnOpen').addEventListener('click', function () { q('#invitation').style.display = 'block'; q('#coverScreen').classList.add('is-closing'); if (window.AOS) { AOS.refresh() } setTimeout(function () { q('#coverScreen').style.display = 'none' }, 5000) });
+        q('#btnOpen').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.click() } });
         var T = new Date('2027-03-20T08:00:00+07:00');
-
         function tick() {
-            var d = Math.max(0, T - new Date()),
-                v = [Math.floor(d / 864e5), Math.floor(d / 36e5) % 24, Math.floor(d / 6e4) % 60, Math.floor(d / 1e3) % 60];
-            document.querySelectorAll('[data-countdown-target] .border h1').forEach(function(e, i) {
-                e.textContent = String(v[i]).padStart(2, '0')
-            })
+            var d = Math.max(0, T - new Date()), v = [Math.floor(d / 864e5), Math.floor(d / 36e5) % 24, Math.floor(d / 6e4) % 60, Math.floor(d / 1e3) % 60];
+            document.querySelectorAll('[data-countdown-target] .border h1').forEach(function (e, i) { e.textContent = String(v[i]).padStart(2, '0') })
         }
-        tick();
-        setInterval(tick, 1000);
-        var c = q('#content');
-        q('#toggleBtn').addEventListener('click', function() {
-            c.classList.toggle('active')
-        });
-        document.querySelectorAll('.gift-copy-btn').forEach(function(b) {
-            b.addEventListener('click', function() {
-                try {
-                    navigator.clipboard.writeText(b.dataset.copy)
-                } catch (e) {}
-                b.textContent = 'Tersalin';
-                setTimeout(function() {
-                    b.textContent = 'Salin'
-                }, 1500)
-            })
-        });
-        var m = q('#musicToggle');
-        m.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>';
-        m.addEventListener('click', function() {
-            var p = m.classList.toggle('playing');
-            m.setAttribute('aria-pressed', p)
-        });
-        var f = q('#catalogMessageForm'),
-            L = q('#catalogMessageList'),
-            S = q('#catalogMessageStatus');
-        f.addEventListener('submit', function(ev) {
-            ev.preventDefault();
-            var d = new FormData(f),
-                h = d.get('attendance') === 'hadir';
-            var a = document.createElement('article');
-            a.className = 'message-card';
-            var hd = document.createElement('div');
-            hd.className = 'message-card-header';
-            var ai = document.createElement('div');
-            ai.className = 'message-author-info';
-            var nm = document.createElement('strong');
-            nm.textContent = d.get('name');
-            var at = document.createElement('span');
-            at.className = 'message-attendance ' + (h ? 'is-present' : 'is-absent');
-            at.textContent = h ? 'Hadir' : 'Tidak hadir';
-            ai.append(nm, at);
-            var tm = document.createElement('time');
-            tm.textContent = 'Baru saja';
-            hd.append(ai, tm);
-            var p = document.createElement('p');
-            p.className = 'message-body';
-            p.textContent = d.get('message');
-            a.append(hd, p);
-            L.prepend(a);
-            f.reset();
-            S.textContent = 'Pesan ditambahkan untuk pratinjau ini saja.'
+        tick(); setInterval(tick, 1000);
+        var c = q('#content'); q('#toggleBtn').addEventListener('click', function () { c.classList.toggle('active') });
+        document.querySelectorAll('.gift-copy-btn').forEach(function (b) { b.addEventListener('click', function () { try { navigator.clipboard.writeText(b.dataset.copy) } catch (e) { } b.textContent = 'Tersalin'; setTimeout(function () { b.textContent = 'Salin' }, 1500) }) });
+        var m = q('#musicToggle'); m.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>'; m.addEventListener('click', function () { var p = m.classList.toggle('playing'); m.setAttribute('aria-pressed', p) });
+        var f = q('#catalogMessageForm'), L = q('#catalogMessageList'), S = q('#catalogMessageStatus');
+        f.addEventListener('submit', function (ev) {
+            ev.preventDefault(); var d = new FormData(f), h = d.get('attendance') === 'hadir';
+            var a = document.createElement('article'); a.className = 'message-card';
+            var hd = document.createElement('div'); hd.className = 'message-card-header';
+            var ai = document.createElement('div'); ai.className = 'message-author-info';
+            var nm = document.createElement('strong'); nm.textContent = d.get('name');
+            var at = document.createElement('span'); at.className = 'message-attendance ' + (h ? 'is-present' : 'is-absent'); at.textContent = h ? 'Hadir' : 'Tidak hadir';
+            ai.append(nm, at); var tm = document.createElement('time'); tm.textContent = 'Baru saja'; hd.append(ai, tm);
+            var p = document.createElement('p'); p.className = 'message-body'; p.textContent = d.get('message');
+            a.append(hd, p); L.prepend(a); f.reset(); S.textContent = 'Pesan ditambahkan untuk pratinjau ini saja.'
         });
     </script>
 </body>
