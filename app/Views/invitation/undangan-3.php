@@ -14,10 +14,7 @@
 $slug = (string) ($invitation['slug'] ?? '');
 $groomLabel = trim((string) ($invitation['groom_nickname'] ?? '')) ?: trim((string) ($invitation['groom_name'] ?? ''));
 $brideLabel = trim((string) ($invitation['bride_nickname'] ?? '')) ?: trim((string) ($invitation['bride_name'] ?? ''));
-$coverPhoto = trim((string) ($invitation['cover_photo'] ?? ''));
-$coverPhotoUrl = $coverPhoto !== '' && $slug !== ''
-    ? base_url('img/cover-photo/' . rawurlencode($slug) . '/' . rawurlencode(basename($coverPhoto)))
-    : null;
+$coverPhotoUrl = base_url('img/cover-photo/sasuke-sakura/sasuke-sakura.png');
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -39,9 +36,9 @@ $coverPhotoUrl = $coverPhoto !== '' && $slug !== ''
         <?php if ($coverPhotoUrl): ?>
             style="--cover-photo: url('<?= esc($coverPhotoUrl, 'attr') ?>');"
         <?php endif; ?>>
-        <img src="<?= base_url('img/undangan-3/dekorasi/top-flow.png') ?>" alt="" class="flower flower-top-left">
-        <img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow.png') ?>" alt="" class="flower flower-bottom">
-        <img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow-kiri.png') ?>" alt="" class="flower flower-bottom-left">
+        <img src="<?= base_url('img/undangan-3/dekorasi/sakura-left.png') ?>" alt="" class="flower flower-top-left">
+        <img src="<?= base_url('img/undangan-3/dekorasi/sakura-right-bawah.png') ?>" alt="" class="flower flower-bottom">
+        <img src="<?= base_url('img/undangan-3/dekorasi/sakura-left-bawah.png') ?>" alt="" class="flower flower-bottom-left">
         <div class="text-center second-cover animate__animated animate__zoomIn animate__delay-1s">
             <span class="work-sans wedding-text animate__animated animate__zoomIn animate__delay-1s">THE WEDDING OF</span>
             <h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s"><?= esc($groomLabel) ?> &amp; <?= esc($brideLabel) ?></h1>
@@ -54,8 +51,8 @@ $coverPhotoUrl = $coverPhoto !== '' && $slug !== ''
     <div class="invitation" id="invitation">
         <button id="musicToggle" class="music-toggle" type="button" aria-label="Putar musik" aria-pressed="false"></button>
         <section class="save-date">
-            <div class="ftl"><img src="<?= base_url('img/undangan-3/dekorasi/top-flow.png') ?>" alt="" class="flower flower-top-left"></div>
-            <div class="fbr"><img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow.png') ?>" alt="" class="flower flower-bottom"></div>
+            <div class="ftl"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-left.png') ?>" alt="" class="flower flower-top-left"></div>
+            <div class="fbr"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-right-bawah.png') ?>" alt="" class="flower flower-bottom"></div>
             <span class="wedding-text work-sans">THE WEDDING OF</span>
             <?php if ($coverPhotoUrl): ?>
                 <img src="<?= esc($coverPhotoUrl, 'attr') ?>" class="foto" alt="<?= esc($groomLabel . ' dan ' . $brideLabel) ?>">

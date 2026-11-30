@@ -19,33 +19,64 @@
 
 <body>
     <div class="cover" id="coverScreen"
-        style="--cover-photo: url('<?= base_url('img/undangan-3/cover.png') ?>');">
-        <img src="<?= base_url('img/undangan-3/dekorasi/top-flow.png') ?>" alt="" class="flower flower-top-left">
-        <img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow.png') ?>" alt="" class="flower flower-bottom">
-        <img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow-kiri.png') ?>" alt="" class="flower flower-bottom-left">
+        style="--cover-photo: url('<?= base_url('img/cover-photo/sasuke-sakura/sasuke-sakura.png') ?>');">
+        <!-- <img src="<?= base_url('img/undangan-3/dekorasi/sakura-left.png') ?>" alt="" class="flower flower-top-left"> -->
+        <img src="<?= base_url('img/undangan-3/dekorasi/sakura-right-bawah.png') ?>" alt="" class="flower flower-bottom">
+        <img src="<?= base_url('img/undangan-3/dekorasi/sakura-left-bawah.png') ?>" alt="" class="flower flower-bottom-left">
         <div class="text-center second-cover animate__animated animate__zoomIn animate__delay-1s">
             <span class="work-sans wedding-text animate__animated animate__zoomIn animate__delay-1s">THE WEDDING OF</span>
-            <h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s">Eren &amp; Mikasa</h1>
+            <h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s">Sasuke &amp; Sakura</h1>
             <span class="work-sans kepada animate__animated animate__zoomIn animate__delay-1s">Kepada Bapak/Ibu/Saudara/i</span>
-            <h4 id="namaTamu" class="work-sans animate__animated animate__zoomIn animate__delay-1s"></h4>
+            <h4 id="namaTamu" class="work-sans animate__animated animate__zoomIn animate__delay-1s">Nama Tamu</h4>
             <p id="btnOpen" class="work-sans animate__animated animate__zoomIn animate__delay-1s"><i class="bi bi-envelope-open-fill"></i> Buka Undangan</p>
         </div>
     </div>
 
     <div class="invitation" id="invitation">
-        <button id="musicToggle" class="music-toggle" type="button" aria-label="Putar musik" aria-pressed="false"></button>
+        <!-- <button id="musicToggle" class="music-toggle" type="button" aria-label="Putar musik" aria-pressed="false"></button> -->
 
-        <!-- URUTAN BARU: save-date > gallery > story > date-locate > opening-couple > gift > message > closing > thank-you -->
+        <!-- URUTAN BARU: save-date > opening-couple > gallery > story > date-locate > gift > message > closing > thank-you -->
 
         <section class="save-date">
-            <div class="ftl animate__animated animate__slideInLeft animate__delay-1s"><img src="<?= base_url('img/undangan-3/dekorasi/top-flow.png') ?>" alt="" class="flower flower-top-left"></div>
-            <div class="fbr animate__animated animate__slideInRight animate__delay-1s"><img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow.png') ?>" alt="" class="flower flower-bottom"></div>
+            <div class="ftl animate__animated animate__slideInLeft animate__delay-1s"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-left.png') ?>" alt="" class="flower flower-top-left"></div>
+            <div class="fbr animate__animated animate__slideInRight animate__delay-1s"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-right-bawah.png') ?>" alt="" class="flower flower-bottom"></div>
             <span class="animate__animated animate__zoomIn animate__delay-1s wedding-text work-sans">THE WEDDING OF</span>
-            <img src="<?= base_url('img/undangan-3/cover.png') ?>" class="foto animate__animated animate__zoomIn animate__delay-1s" alt="Eren dan Mikasa">
-            <h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s">Eren &amp; Mikasa</h1>
-            <span class="paragph text-center work-sans animate__animated animate__zoomIn animate__delay-1s">Kami berharap Anda menjadi bagian dari hari istimewa kami.</span>
+            <img src="<?= base_url('img/cover-photo/sasuke-sakura/sasuke-sakura.png') ?>" class="foto animate__animated animate__zoomIn animate__delay-1s" alt="Eren dan Mikasa">
+            <h1 class="great-vibes animate__animated animate__zoomIn animate__delay-1s">Sasuke &amp; Sakura</h1>
+            <span class="paragph text-center work-sans animate__animated animate__zoomIn animate__delay-1s">Kami berharap Anda menjadi bagian dari <br> hari istimewa kami.</span>
             <p class="date text-center work-sans animate__animated animate__zoomIn animate__delay-1s">Sabtu, 20 Maret 2027</p>
             <a href="#date-locate" class="btn-save-date text-center animate__animated animate__zoomIn animate__delay-1s">Save The Date</a>
+        </section>
+
+        <section class="opening-couple">
+            <div class="card">
+                <div class="container text-center">
+                    <p data-aos="zoom-in-up" data-aos-duration="1500" data-aos-delay="600" class="work-sans"><i>Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu.<br><br>(Qs. Ar-Rum : 21)</i></p>
+                </div>
+            </div>
+            <div class="content text-center">
+                <div>
+                    <p data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="600" class="great-vibes">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+                    <p data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="800" class="salam-pembuka work-sans">Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat sekalian untuk menghadiri acara pernikahan kami.</p>
+                </div>
+                <div>
+                    <img data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1000" src="<?= base_url('img/couple/eren-mikasa/eren.png') ?>" alt="Eren">
+                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1100" class="great-vibes">Eren Yeager</h1>
+                    <span data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="1200" class="work-sans">Putra pertama dari Grisha Yeager <br>dan Carla Yeager</span>
+                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1300" class="great-vibes and">&amp;</h1>
+                    <img data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1400" src="<?= base_url('img/couple/eren-mikasa/mikasa.png') ?>" alt="Mikasa">
+                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1500" class="great-vibes">Mikasa Ackerman</h1>
+                    <span data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1600" class="work-sans">Putri pertama dari Mr. Ackerman <br>dan Mrs. Ackerman</span>
+                </div>
+            </div>
+            <div class="wave-stack">
+                <svg class="wave wave-back" viewBox="0 0 390 80" preserveAspectRatio="none">
+                    <path d="M0,35 C40,50 70,55 110,48 C160,40 190,18 240,22 C290,26 330,48 390,40 L390,80 L0,80 Z" />
+                </svg>
+                <svg class="wave wave-front" viewBox="0 0 390 80" preserveAspectRatio="none">
+                    <path d="M0,50 C45,65 90,68 140,58 C190,48 230,28 280,30 C330,32 360,52 390,48 L390,80 L0,80 Z" />
+                </svg>
+            </div>
         </section>
 
         <section class="gallery">
@@ -140,37 +171,6 @@
             </div>
         </section>
 
-        <section class="opening-couple">
-            <div class="card">
-                <div class="container text-center">
-                    <p data-aos="zoom-in-up" data-aos-duration="1500" data-aos-delay="600" class="work-sans"><i>Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu.<br><br>(Qs. Ar-Rum : 21)</i></p>
-                </div>
-            </div>
-            <div class="content text-center">
-                <div>
-                    <p data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="600" class="great-vibes">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
-                    <p data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="800" class="salam-pembuka work-sans">Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat sekalian untuk menghadiri acara pernikahan kami.</p>
-                </div>
-                <div>
-                    <img data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1000" src="<?= base_url('img/couple/eren-mikasa/eren.png') ?>" alt="Eren">
-                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1100" class="great-vibes">Eren Yeager</h1>
-                    <span data-aos="zoom-in" data-aos-duration="1800" data-aos-delay="1200" class="work-sans">Putra pertama dari Grisha Yeager <br>dan Carla Yeager</span>
-                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1300" class="great-vibes and">&amp;</h1>
-                    <img data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1400" src="<?= base_url('img/couple/eren-mikasa/mikasa.png') ?>" alt="Mikasa">
-                    <h1 data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1500" class="great-vibes">Mikasa Ackerman</h1>
-                    <span data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="1600" class="work-sans">Putri pertama dari Mr. Ackerman <br>dan Mrs. Ackerman</span>
-                </div>
-            </div>
-            <div class="wave-stack">
-                <svg class="wave wave-back" viewBox="0 0 390 80" preserveAspectRatio="none">
-                    <path d="M0,35 C40,50 70,55 110,48 C160,40 190,18 240,22 C290,26 330,48 390,40 L390,80 L0,80 Z" />
-                </svg>
-                <svg class="wave wave-front" viewBox="0 0 390 80" preserveAspectRatio="none">
-                    <path d="M0,50 C45,65 90,68 140,58 C190,48 230,28 280,30 C330,32 360,52 390,48 L390,80 L0,80 Z" />
-                </svg>
-            </div>
-        </section>
-
         <section class="gift">
             <div class="text-center card">
                 <h1 class="great-vibes">Amplop Digital</h1>
@@ -235,7 +235,7 @@
         <section class="closing"></section>
         <section class="thank-you">
             <div class="thank-you-inner">
-                <div class="flower-dekorasi"><img src="<?= base_url('img/undangan-3/dekorasi/top-flow.png') ?>" alt="" class="flower flower-top-left"><img src="<?= base_url('img/undangan-3/dekorasi/bottom-flow.png') ?>" alt="" class="flower flower-bottom"></div>
+                <div class="flower-dekorasi"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-left.png') ?>" alt="" class="flower flower-top-left"><img src="<?= base_url('img/undangan-3/dekorasi/sakura-right-bawah.png') ?>" alt="" class="flower flower-bottom"></div>
                 <h1 class="great-vibes">Terima Kasih</h1>
                 <p class="work-sans">Dengan penuh rasa hormat dan sukacita, kami berharap Bapak/Ibu/Saudara/i berkenan meluangkan waktu untuk hadir serta memberikan doa restu. Kehadiran dan doa yang diberikan merupakan kebahagiaan tersendiri bagi kami.</p>
             </div>
