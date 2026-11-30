@@ -150,7 +150,7 @@
                     </a>
                     <a class="catalog-card catalog-card-photo" href="<?= base_url('catalogs/undangan-3') ?>">
                         <div class="catalog-preview"><span class="preview-badge">Tema 03</span><img
-                                src="<?= base_url('img/catalog-design/undangan-1.png') ?>"
+                                src="<?= base_url('img/catalog-design/undangan-3.png') ?>"
                                 alt="Preview tema undangan Gallery Story">
                             <div class="preview-overlay"><span>Lihat contoh <i class="bi bi-arrow-up-right"></i></span>
                             </div>
